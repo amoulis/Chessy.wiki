@@ -34,5 +34,18 @@ The Pawn (P) could not always has the same movement:
 1 1  1  
 P P P  
 
+#Thoughts
 
+Ok, so a Piece:  
+* has a type
+* belongs to a player
+* has a state (dead or alive)
+* has a position on the board
 
+A new piece can appears on the board (promotion).  
+A piece can disappeared from the board (when its taken).
+
+A type has:  
+* A wining condition or not (King or not)
+* several ways to move
+* movements conditionsThe board is 8x8 array or table.  
