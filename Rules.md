@@ -7,32 +7,32 @@ The board is 8x8 squares that means 64 possible positions).
 
 Here are listed the pieces
 
-King (1)
-Queen (1)
-Rook (2)
-Bishop (2)
-Knight (2)
-Pawn (8)
+King (1)  
+Queen (1)  
+Rook (2)  
+Bishop (2)  
+Knight (2)  
+Pawn (8)  
 
 Each type of piece has its own movement.
 
-King (K), Queen (Q), Rook (R) and Bishop (B):
-111  III  I  I I
-1K1  IQI IRI  B  
-111  III  I  I I
+King (K), Queen (Q), Rook (R) and Bishop (B):  
+111  III  I  I I  
+1K1  IQI IRI  B    
+111  III  I  I I  
 
-The knight (N) is more tricky:
-X111X
-1 1 1
-11N11
-1 1 1
-X111X
+The knight (N) is more tricky:  
+X111X  
+1 1 1  
+11N11  
+1 1 1  
+X111X  
 
-The Pawn (P) could not always has the same movement:
+The Pawn (P) could not always has the same movement:  
 
-  X
-1 1  1
-P P P
+  X  
+1 1  1  
+P P P  
 
 
 
