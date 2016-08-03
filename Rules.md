@@ -17,9 +17,9 @@ Pawn (8)
 Each type of piece has its own movement.
 
 King (K), Queen (Q), Rook (R) and Bishop (B):  
-111  III  I  I I  
-1K1  IQI IRI  B    
-111  III  I  I I  
+111\ \ III\ \ \ I  I I  
+1K1\ \ IQI\ \ IRI  B    
+111\ \ III\ \ I  I I  
 
 The knight (N) is more tricky:  
 X111X  
