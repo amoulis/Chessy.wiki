@@ -48,4 +48,8 @@ A piece can disappeared from the board (when its taken).
 A type has:  
 * A wining condition or not (King or not)
 * several ways to move
-* movements conditionsThe board is 8x8 array or table.  
+* movements conditions
+
+A piece might be unable to move due to another piece being already on the saure or check condition (only for the king).
+
+A board is 8x8 array or table, with each square having a state (busy or not).
